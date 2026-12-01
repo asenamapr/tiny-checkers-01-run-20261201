@@ -1,8 +1,5 @@
 # tiny-checkers-01-run-20261201
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
-[![repo](https://img.shields.io/badge/repo-asenamapr%2Ftiny--checkers--01--run--20261201-green)](https://github.com/asenamapr/tiny-checkers-01-run-20261201)
-
 The strongest checkers engine in 4 KB of Python — a make.fun bounty entry for
 [tiny-checkers-01-run-20261201](https://make.fun/bounty/tiny-checkers-01-run-20261201).
 
